@@ -7,11 +7,12 @@ class User {
 }
 
 class Order {
-  constructor(id, userId, state, history) {
+  constructor(id, userId, state, history, price) {
     this.id = id;
     this.userId = userId;
     this.state = new CreatedState();
     this.history = history || [];
+    this.price = 100;
   }
   setState(s) {
     this.state = s;
